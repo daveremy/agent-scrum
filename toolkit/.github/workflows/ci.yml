@@ -1,0 +1,23 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+env:
+  CLEAN_INSTALL_TSC: ${{ github.workspace }}/node_modules/.bin/tsc
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18"
+      - run: npm install --no-audit --no-fund
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+      - run: node scripts/seam-check.ts --registered
+      # The clean-install check runs the pinned tsc --noEmit over every toolkit file, then a sprint lint and a points tally with the network cut. Exit 2 (UNKNOWN) fails the step.
+      - run: node scripts/clean-install-check.ts
+      - run: node scripts/test-seam-check.ts
+      - run: node scripts/test-team-clean-install.ts

@@ -42,8 +42,15 @@ a story only when its done condition holds. Add the rest only as observed failur
 ## What this is, and is not
 
 This is a description of one working system, offered so others can try the method, criticize it
-and improve it. It is not a product, a framework to install or a commercial offering. The
-reference implementation is a personal project; its code is not part of this repository.
+and improve it. It is not a product or a commercial offering. The reference implementation is a
+personal project; most of its code is not part of this repository.
+
+## Toolkit
+
+[`toolkit/`](toolkit/) holds a small part of the reference implementation: a linter that checks a
+sprint backlog is ready to start, and a points tally that counts each story once, in the sprint
+where its pull request merges. It needs Node 22.18 or newer and has no runtime dependencies. See
+[`toolkit/README.md`](toolkit/README.md).
 
 ## Feedback
 
@@ -54,7 +61,8 @@ from other implementations are the most useful contribution.
 
 The paper and this README are licensed under
 [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (see `LICENSE`).
-Reuse, adapt and share it, with attribution.
+Reuse, adapt and share it, with attribution. The code in `toolkit/` is licensed under the Apache
+License 2.0 (see `toolkit/LICENSE`).
 
 ## Citation
 

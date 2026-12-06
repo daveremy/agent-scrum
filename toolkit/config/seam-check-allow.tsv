@@ -1,0 +1,8 @@
+# Allow-list for the registered check `seam-check`: <pattern name>TAB<path glob>TAB<reason>. A line without a reason is refused (UNKNOWN).
+# Pattern names: email-address, chat-id, home-path, tailnet-suffix, cuid-id, project-id.
+email-address	scripts/test-seam-check.ts	planted fixture in the seam check's own test: a made-up value the pattern must catch
+chat-id	scripts/test-seam-check.ts	planted fixture in the seam check's own test: a made-up value the pattern must catch
+home-path	scripts/test-seam-check.ts	planted fixture in the seam check's own test: a made-up value the pattern must catch
+tailnet-suffix	scripts/test-seam-check.ts	planted fixture in the seam check's own test: a made-up value the pattern must catch
+cuid-id	scripts/test-seam-check.ts	planted fixture in the seam check's own test: a made-up value the pattern must catch
+project-id	scripts/test-seam-check.ts	planted fixture in the seam check's own test: a made-up value the pattern must catch

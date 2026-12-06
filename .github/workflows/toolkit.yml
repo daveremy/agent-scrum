@@ -1,0 +1,27 @@
+name: Toolkit CI
+on:
+  push:
+    paths: ["toolkit/**", ".github/workflows/toolkit.yml"]
+  pull_request:
+    paths: ["toolkit/**", ".github/workflows/toolkit.yml"]
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: toolkit
+env:
+  CLEAN_INSTALL_TSC: ${{ github.workspace }}/toolkit/node_modules/.bin/tsc
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18"
+      - run: npm install --no-audit --no-fund
+      - run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+      - run: node scripts/seam-check.ts --registered
+      - run: node scripts/clean-install-check.ts
+      - run: node scripts/test-seam-check.ts
+      - run: node scripts/test-team-clean-install.ts
