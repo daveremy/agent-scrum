@@ -2,7 +2,7 @@
 
 Agent Scrum is a scrum toolkit for teams of coding agents. A scrum master runs one sprint backlog (a packet of rows), a planner proposes it, reviewers read each row's change, and a product owner decides. The toolkit lints a sprint backlog and tallies its points.
 
-This package is staged: nothing is published yet.
+It is not on npm yet: run it from a clone of this repository.
 
 ## Install
 
