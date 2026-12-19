@@ -9,4 +9,8 @@ version: "0.2"
 date-released: 2026-12-18
 license: CC-BY-4.0
 url: "https://github.com/daveremy/agent-scrum"
-doi: "10.5281/zenodo.23771170"
+doi: "10.5281/zenodo.25401843"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23771170"
+    description: "Concept DOI (all versions; resolves to the latest)"
