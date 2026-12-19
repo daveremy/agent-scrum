@@ -7,7 +7,7 @@ Part of **Working Agents**, a living series of working papers on operating AI ag
 A sprint methodology for continuous software development by teams of AI coding agents, with
 observations from 324 sprints.
 
-**Read the paper:** [web](https://daveremy.github.io/agent-scrum/) · [PDF](docs/agent-scrum.pdf) · [source](docs/index.html)
+**Read the paper (version 0.2, 18 December 2026):** [web](https://daveremy.github.io/agent-scrum/) · [PDF](https://daveremy.github.io/agent-scrum/agent-scrum.pdf) · [source](docs/index.html)
 
 **Short on time?** [The deck, 16 slides](https://spacesheep.dev/@davidlremy/agent-scrum-deck) · [deck PDF](docs/agent-scrum-deck.pdf)
 · deck version 0.1, 28 October 2026
@@ -19,9 +19,10 @@ points, velocity, a Definition of Done and a retrospective) and rescales them fo
 last three hours instead of two weeks (two hours until 2 November 2026). Capacity comes from model rate limits instead of headcount,
 and cost is measured as *token velocity*, the tokens consumed per merged story point. A
 product-owner agent holds the conversation with the human and plans; separate scrum-team agents,
-started on demand, run the sprints. In the reference implementation (90 two-hour sprints run by the scrum-team agent, 19 to 28 October 2026), 79% of committed stories
-reached done inside the sprint, ceremony took under five minutes per sprint, and the human
-stakeholder spent under two hours a day.
+started on demand, run the sprints. In the reference implementation (90 two-hour sprints run by the scrum-team agent, 19 to 28 October 2026), 297 of 375 committed stories
+(79%) met their done condition inside the sprint. Version 0.2 adds an exploratory pilot in which
+three estimator agents sized each story; on 51 scored stories, line counts predicted from code
+inspection ranked the observed lines changed closely (Spearman's rho = 0.83).
 
 ## Where to start
 
@@ -33,6 +34,10 @@ a story only when its done condition holds. Add the rest only as observed failur
 
 ## Versions
 
+- **0.2**, 18 December 2026: a new section on estimating (three estimator agents per story, scored
+  on 51 stories; an exploratory result that a later version will rescore on new data), review
+  seats, the sprint mix, deterministic checks, per-story token records, and corrections to
+  version 0.1.1's measurements.
 - **0.1.1**, 11 November 2026: facts only. Sprints last three hours since 2 November 2026; every
   sprint carries a backlog refinement story; points count when the pull request merges; a sprint
   backlog is committed about an hour ahead; sprint planning is a pluggable step; American
@@ -67,7 +72,7 @@ License 2.0 (see `toolkit/LICENSE`).
 ## Citation
 
 Remy, D. *Agent Scrum: A sprint methodology for continuous software development by AI agent
-teams, with observations from 324 sprints.* Working paper, version 0.1.1, November 2026.
+teams, with observations from 324 sprints.* Working paper, version 0.2, December 2026.
 https://github.com/daveremy/agent-scrum
 
 *Created in collaboration with AI.*
